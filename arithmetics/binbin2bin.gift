@@ -1,54 +1,14 @@
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000110 + 010100= {=011010}
+000000 + 000110= {=000110}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-010000 + 000110= {=010110}
+010001 + 001000= {=011001}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-011001 + 010011= {=101100}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-001100 + 010000= {=011100}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-010001 + 011000= {=101001}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-001011 + 010110= {=100001}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-000101 + 000101= {=001010}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-010001 + 010010= {=100011}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-011101 + 001011= {=101000}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-000110 + 000101= {=001011}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-001000 + 001111= {=010111}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-001010 + 011000= {=100010}
-
-Convenção: resposta em binário com 6 bits.
-Resolver a operação aritmética:
-010101 + 011111= {=110100}
+000111 + 001001= {=010000}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
@@ -56,145 +16,185 @@ Resolver a operação aritmética:
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-011001 + 011001= {=110010}
+000010 + 000111= {=001001}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000111 + 001011= {=010010}
+010101 + 011001= {=101110}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-011010 + 010011= {=101101}
+001110 + 001001= {=010111}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-010010 + 000111= {=011001}
+011111 + 001110= {=101101}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000101 + 000000= {=000101}
+000010 + 010101= {=010111}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000011 + 000110= {=001001}
+011001 + 000111= {=100000}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-011110 + 011101= {=111011}
+000010 + 010000= {=010010}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000001 + 010111= {=011000}
+000011 + 001110= {=010001}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000000 + 000110= {=000110}
+011110 + 100000= {=111110}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-011010 + 001000= {=100010}
+011110 + 000111= {=100101}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000001 + 011001= {=011010}
+011011 + 010001= {=101100}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001110 + 000011= {=010001}
+000011 + 010101= {=011000}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001011 + 000100= {=001111}
+001001 + 001101= {=010110}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001101 + 011100= {=101001}
+010001 + 001011= {=011100}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001010 + 010111= {=100001}
+011100 + 000100= {=100000}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-011110 + 010110= {=110100}
+001101 + 010001= {=011110}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000011 + 011100= {=011111}
+001110 + 000000= {=001110}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-011010 + 011010= {=110100}
+011110 + 001110= {=101100}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001110 + 000101= {=010011}
+010011 + 001101= {=100000}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-010100 + 010101= {=101001}
+010001 + 000001= {=010010}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001111 + 010001= {=100000}
+000011 + 001110= {=010001}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-010111 + 001101= {=100100}
+001100 + 010001= {=011101}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-010000 + 010010= {=100010}
+000110 + 011001= {=011111}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-011101 + 000000= {=011101}
+000100 + 011011= {=011111}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001010 + 010011= {=011101}
+010010 + 001111= {=100001}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-010100 + 011110= {=110010}
+011011 + 000110= {=100001}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001111 + 011001= {=101000}
+010001 + 100000= {=110001}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000010 + 000000= {=000010}
+001111 + 001000= {=010111}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-010011 + 010010= {=100101}
+001110 + 001001= {=010111}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001110 + 000111= {=010101}
+010100 + 011111= {=110011}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000011 + 010100= {=010111}
+001101 + 000001= {=001110}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-010000 + 001111= {=011111}
+001111 + 100000= {=101111}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-000101 + 001011= {=010000}
+011011 + 000101= {=100000}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001001 + 000110= {=001111}
+011001 + 000011= {=011100}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-001100 + 011011= {=100111}
+001101 + 000001= {=001110}
 
 Convenção: resposta em binário com 6 bits.
 Resolver a operação aritmética:
-011111 + 000010= {=100001}
+011001 + 001010= {=100011}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+000111 + 000110= {=001101}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+010101 + 010101= {=101010}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+011110 + 001100= {=101010}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+000000 + 001000= {=001000}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+001001 + 010011= {=011100}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+011100 + 100000= {=111100}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+010000 + 001000= {=011000}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+000111 + 001100= {=010011}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+000011 + 010110= {=011001}
+
+Convenção: resposta em binário com 6 bits.
+Resolver a operação aritmética:
+001001 + 011001= {=100010}
 

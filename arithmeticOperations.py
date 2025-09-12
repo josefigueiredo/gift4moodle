@@ -145,7 +145,7 @@ for i in range(50):
     linhas.append('Convenção: Utilizando Complemento de 2; resposta em binário com 6 bits.\n')
     linhas.append('Resolver a operação aritmética:\n')
  
-    linhas.append(''+str(oper1)+' '+str(oper2)+'=')
+    linhas.append(''+str(oper1)+' + ('+str(oper2)+')=')
     linhas.append(' {='+str(resBin)+'}\n\n')
 
     # grava no arquivo no formato GIFT
